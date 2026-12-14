@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./banner.png" alt="Jamila Lakhouit - IT & Cybersecurity" width="100%" />
+</p>
 Hi, I'm Jamila Lakhouit 👋
 
 IT Technician | Digital Infrastructure & Cybersecurity
